@@ -1,0 +1,6 @@
+{
+  "paths": [
+    "Keywords/com/company/download/PdfDownloadKeywords.groovy",
+    "Keywords/com/company/pdf/PdfValidationKeywords.groovy"
+  ]
+}
