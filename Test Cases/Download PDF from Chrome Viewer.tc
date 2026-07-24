@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Sample test demonstrating downloadCurrentPdfPage — for when the app navigates directly to a PDF URL instead of triggering a file download via button click.</description>
+   <name>Download PDF from Chrome Viewer</name>
+   <tag>GenAI,download,pdf,sample</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2e02661e-3f2b-4c21-aaa1-5293d7634467</testCaseGuid>
+</TestCaseEntity>
